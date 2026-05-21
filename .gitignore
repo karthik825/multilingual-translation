@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Data &amp; checkpoints — don't commit large artifacts
+data/raw/
+data/prepared/
+checkpoints/
+*.ckpt
+*.bin
+*.safetensors
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+runs/
+wandb/

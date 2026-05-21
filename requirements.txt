@@ -1,0 +1,13 @@
+torch>=2.1.0
+transformers>=4.40.0
+peft>=0.10.0
+accelerate>=0.29.0
+datasets>=2.18.0
+sacrebleu>=2.4.0
+rouge-score>=0.1.2
+pyspark>=3.5.0
+pandas>=2.0.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+python-multipart>=0.0.9
